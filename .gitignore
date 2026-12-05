@@ -1,0 +1,14 @@
+# Meson build directories
+/build/
+/build-*/
+
+# Outputs of a manual build
+*.o
+*.xcoff
+*.pef
+*.bin
+
+# Copies of the file being patched, if kept here by mistake: never commit ATI's driver
+ATI Driver Update
+*.ndrv
+*_ndrv
