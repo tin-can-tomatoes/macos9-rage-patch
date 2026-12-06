@@ -134,4 +134,4 @@ src/app.r                   Rez source: 'cfrg' and 4 MB 'SIZE' resources
 tools/ati1080-patch.pl      command-line alternative (one driver only)
 ```
 
-No licence has been chosen for this code yet.
+Licensed under the MIT License; see [LICENSE](LICENSE).
